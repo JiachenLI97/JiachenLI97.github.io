@@ -2,7 +2,7 @@ const siteIndex = [
  [
   "Home",
   "Jiachen Li 李佳晨",
-  "Jiachen Li I am an Assistant Professor in the Department of Public Finance at the Central University of Finance and Economics in Beijing. I received my Ph.D. in Economics from Renmin University of China in 2025. My research interests are development economics and fiscal history. I study the social and economic consequences of fiscal reforms, with a focus on China. Email jiachenli@cufe.edu.cn jiachenli1997@gmail.com School of Public Finance and Taxation Central University of Finance and Economics Beijing, China CUFE",
+  "Jiachen Li I am an Assistant Professor in the Department of Public Finance at the Central University of Finance and Economics in Beijing. I received my Ph.D. in Economics from Renmin University of China in 2025. My research interests are development economics and fiscal history. I study the social and economic consequences of fiscal reforms in imperial and Republican China. Email jiachenli@cufe.edu.cn jiachenli1997@gmail.com School of Public Finance and Taxation Central University of Finance and Economics Beijing, China CUFE",
   "index.html"
  ],
  [
@@ -56,7 +56,7 @@ const siteIndex = [
  [
   "CV",
   "Curriculum Vitae",
-  "Curriculum Vitae Contact Email jiachenli@cufe.edu.cn jiachenli1997@gmail.com Employment 2026- Assistant Professor , Central University of Finance and Economics Department of Public Finance, School of Public Finance and Taxation 2025-2026 Postdoctoral Research Fellow , Hong Kong Baptist University School of Business Education 2020-2025 Ph.D. in Economics , Renmin University of China School of Economics 2023-2024 Visiting Ph.D. Student , University of California San Diego School of Global Policy and Strategy, funded by the China Scholarship Council 2016-2020 Bachelor of Economics , Northwest University, China School of Economics and Management Research Interests Development economics and fiscal history 简历 教育背景 工作经历 研究方向 联系方式",
+  "Curriculum Vitae Contact Email jiachenli@cufe.edu.cn jiachenli1997@gmail.com Employment 2026- Assistant Professor , Central University of Finance and Economics Department of Public Finance, School of Public Finance and Taxation 2025-2026 Postdoctoral Research Fellow , Hong Kong Baptist University School of Business Education 2020-2025 Ph.D. in Economics , Renmin University of China School of Economics 2023-2024 Visiting Ph.D. Student , University of California San Diego School of Global Policy and Strategy, funded by the China Scholarship Council 2016-2020 Bachelor of Economics , Northwest University, China School of Economics and Management Research Interests Development economics and fiscal history, with a focus on imperial and Republican China 简历 教育背景 工作经历 研究方向 联系方式",
   "cv/index.html"
  ]
 ];
