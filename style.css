@@ -58,13 +58,13 @@ main{width:min(80.6%,72.875rem);margin:0 auto;padding:2.25rem 0 6rem}
 .resources button,.resources a{white-space:nowrap;font-size:1rem;text-decoration:underline;text-decoration-color:#b1cdd6}
 .resources button:hover,.resources a:hover{text-decoration-color:currentColor;color:#004b66}
 .coauthor{white-space:nowrap}
-.jmp-note{color:#383838;font-size:1rem;margin-top:.7rem;line-height:1.55}
-.jmp-note strong{font-weight:700}
-.jmp-note p+p{margin-top:.15rem}
-.jmp-note details{margin-top:.4rem}
-.jmp-note summary{width:fit-content;cursor:pointer;color:var(--link);text-underline-offset:.16rem}
-.jmp-note dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;margin:.68rem 0 .5rem;max-width:56rem}
-.jmp-note dt{font-weight:700}
+.paper-note{color:#383838;font-size:1rem;margin-top:.7rem;line-height:1.55}
+.paper-note strong{font-weight:700}
+.paper-note p+p{margin-top:.15rem}
+.paper-note details{margin-top:.4rem}
+.paper-note summary{width:fit-content;cursor:pointer;color:var(--link);text-underline-offset:.16rem}
+.paper-note dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;margin:.68rem 0 .5rem;max-width:56rem}
+.paper-note dt{font-weight:700}
 .papers:lang(zh){line-height:1.75}
 .papers:lang(zh) h1{font-size:2.65rem;line-height:1.55;font-weight:300}
 .papers:lang(zh) h2{font-size:1.52rem}
@@ -174,10 +174,10 @@ dialog::backdrop{background:#181c235c}
  .papers section+section,.papers article+article,.vita section+section{border-top:1px solid var(--hair);margin-top:1.45rem;padding-top:1.35rem}
  .papers .resources{gap:.3rem 1.05rem;margin-top:.55rem}
  .papers .resources a,.papers .resources button{font-size:.96rem}
- .jmp-note{margin-top:1rem;font-size:.97rem}
- .jmp-note p+p{margin-top:.45rem}
- .jmp-note details{margin-top:.68rem}
- .jmp-note dl{gap:.65rem .75rem}
+ .paper-note{margin-top:1rem;font-size:.97rem}
+ .paper-note p+p{margin-top:.45rem}
+ .paper-note details{margin-top:.68rem}
+ .paper-note dl{gap:.65rem .75rem}
  .papers h1,.vita h1{margin-bottom:1.9rem}
  .vita .entry{display:block}
  .vita #contact dt{display:none}

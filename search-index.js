@@ -20,7 +20,7 @@ const siteIndex = [
  [
   "Research",
   "Seeds of Market-Based Capitalism: Missionaries, Banks, and China’s Modernization",
-  "Riccardo Di Cato’s Job Market Paper (joint work) Working Papers JMP Christian Missionaries 基督教 SSRN World Bank blog Podcast Selected presentations Economic History Association, SIOE , ASREC, and DevPEC. Funding IHS Research & Travel Grant and TRELS Grant. Conference and seminar history 2026 Economic History Association Annual Meeting (St. Louis), SIOE Conference (INSEAD), ASREC Europe (Venice), ASREC (Chapman University), UCLA Economic History Mini-Conference, HHDI–NIDE Workshop (Belfast), IRES Workshop (Chapman University), and WEFIDEV. 2025 ASREC (George Mason University), SOCAE (UCLA), DevPEC (UC Berkeley), and the University of Bologna Work in Progress Seminar. 2024 Migration and Development Conference (Bologna) and Boston University Center for the Study of Asia.",
+  "with Riccardo Di Cato Working Papers Christian Missionaries 基督教 SSRN World Bank blog Podcast Selected presentations Economic History Association, SIOE , ASREC, and DevPEC. Funding IHS Research & Travel Grant and TRELS Grant. Conference and seminar history 2026 Economic History Association Annual Meeting (St. Louis), SIOE Conference (INSEAD), ASREC Europe (Venice), ASREC (Chapman University), UCLA Economic History Mini-Conference, HHDI–NIDE Workshop (Belfast), IRES Workshop (Chapman University), and WEFIDEV. 2025 ASREC (George Mason University), SOCAE (UCLA), DevPEC (UC Berkeley), and the University of Bologna Work in Progress Seminar. 2024 Migration and Development Conference (Bologna) and Boston University Center for the Study of Asia.",
   "research/index.html#working-1"
  ],
  [
